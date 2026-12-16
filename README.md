@@ -1,5 +1,7 @@
 # Hi, I'm Traliran 👋
 
+<img width="2720" height="640" alt="Traliran" src="https://github.com/user-attachments/assets/33eeb82a-207a-468e-887b-4738f868e7fa" />
+
 Minimalist software developer focused on building lightweight, privacy-first tools, desktop ecosystems, and fast POSIX C utilities.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-Crypto-pink?style=for-the-badge&logo=githubsponsors)](https://github.com/Traliran/Traliran/blob/main/.github/FUNDING.yml) [![Interactive Card](https://img.shields.io/badge/Interactive_Card-Traliran-3584e4?style=for-the-badge)](https://traliran.github.io/) [![Matrix Room](https://img.shields.io/badge/Matrix_Room-%23traliran--dev%3Amatrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/%23traliran-dev:matrix.org)
