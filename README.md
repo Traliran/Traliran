@@ -31,6 +31,10 @@ Minimalist software developer focused on building lightweight, privacy-first too
 
 ## NEWS!
 
+## 20.12.2026
+> **memosSL: Native GTK 4 / Libadwaita Client for Memos**
+> Native Linux client for Memos in Go + GTK 4/Libadwaita with SQLite cache and offline sync. [https://github.com/Traliran/memosSL](https://github.com/Traliran/memosSL)
+
 ## 16.12.2026
 > traliran-ai-hub-driftwm now archive.
 
