@@ -4,11 +4,10 @@
 
 Minimalist software developer focused on building lightweight, privacy-first tools, desktop ecosystems, and fast POSIX C utilities.
 
-[![Sponsor](https://img.shields.io/badge/Sponsor-Crypto-pink?style=for-the-badge&logo=githubsponsors)](https://github.com/Traliran/Traliran/blob/main/.github/FUNDING.yml) [![Interactive Card](https://img.shields.io/badge/Interactive_Card-Traliran-3584e4?style=for-the-badge)](https://traliran.github.io/) [![Matrix Room](https://img.shields.io/badge/Matrix_Room-%23traliran--dev%3Amatrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/%23traliran-dev:matrix.org)
-
+[![Sponsor](https://img.shields.io/badge/Sponsor-Crypto-pink?style=for-the-badge&logo=githubsponsors)](https://github.com/Traliran/Traliran/blob/main/.github/FUNDING.yml) [![Interactive Card](https://img.shields.io/badge/Interactive_Card-Traliran-3584e4?style=for-the-badge)](https://traliran.github.io/) 
 ---
 
-## 🛠️ Featured Projects & Ecosystem
+##  Featured Projects & Ecosystem
 
 | Project | Tech Stack | Description & Key Features |
 | :--- | :--- | :--- |
@@ -21,7 +20,7 @@ Minimalist software developer focused on building lightweight, privacy-first too
 
 ---
 
-## 💻 Tech & Philosophy
+##  Tech & Philosophy
 
 * **Core Stack:** C (POSIX), JavaScript / HTML / CSS (Vanilla & Minimalist), Shell.
 * **Environment:** Fedora, niri, Terminal-first workflow.
@@ -47,8 +46,8 @@ Minimalist software developer focused on building lightweight, privacy-first too
 
 ---
 
-| 📬 Connect | ☕ Support |
+|  Connect |  Support |
 | :--- | :--- |
-| **Email:** [cwcom@proton.me](mailto:cwcom@proton.me) | 💎 **TON:** `UQAQ6hegIZbejKThqa3BYyuo7AX8yuRO2f8yQOP7Ke_QVWe9` |
-| **Telegram:** [@Traliran](https://t.me/Traliran) | 💵 **USDT (TRC20):** `TU8NDNVZJjHtJYLXPz124ZxxszDejjZcp3` |
-| **GitHub:** [@Traliran](https://github.com/Traliran) | 🟣 **Solana (SOL):** `EAcmVHj1HSnSvtVCdFirBnA6wh7BiETmssN1yPjUnTvg` |
+| **Email:** [cwcom@proton.me](mailto:cwcom@proton.me) |  **TON:** `UQAQ6hegIZbejKThqa3BYyuo7AX8yuRO2f8yQOP7Ke_QVWe9` |
+| **Telegram:** [@Traliran](https://t.me/Traliran) |  **USDT (TRC20):** `TU8NDNVZJjHtJYLXPz124ZxxszDejjZcp3` |
+| **GitHub:** [@Traliran](https://github.com/Traliran) |  **Solana (SOL):** `EAcmVHj1HSnSvtVCdFirBnA6wh7BiETmssN1yPjUnTvg` |
