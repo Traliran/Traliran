@@ -31,6 +31,10 @@ Minimalist software developer focused on building lightweight, privacy-first too
 
 ## NEWS!
 
+## 26.12.2026
+> I wrote a book titled "Architecture Under Control," which covers how to manage AI agents and architecture. 
+> [Read](https://github.com/Traliran/Architecture-Under-Control)
+
 ## 20.12.2026
 > **memosSL: Native GTK 4 / Libadwaita Client for Memos**
 > Native Linux client for Memos in Go + GTK 4/Libadwaita with SQLite cache and offline sync. [https://github.com/Traliran/memosSL](https://github.com/Traliran/memosSL)
@@ -40,11 +44,6 @@ Minimalist software developer focused on building lightweight, privacy-first too
 
 ## 5.12.2026
 > Traliran AI Hub [4.1.0](https://github.com/Traliran/traliran-ai-hub/releases/tag/4.1.0)
-
-## **25.11.2026**
-> CWTNote 1.3.0 — Editable Live Preview
-> The main editor now has an editable Live Preview: Markdown is formatted directly in the editor while the underlying text stays plain Markdown.
-> Read more [here](https://github.com/Traliran/CWTNote/releases/tag/1.3.0).
 
 ---
 
