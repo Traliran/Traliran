@@ -34,6 +34,14 @@ Minimalist software developer focused on building lightweight, privacy-first too
 
 ## NEWS!
 
+## 02.01.2027
+> Traliran AI Hub CLI is now archived.
+> I stopped maintaining it, updating it, and fixing bugs. The repository remains available for reference.
+
+## 01.01.2027
+> CTinyASR released — single-binary C11 dictation for Wayland and X11
+> [more](https://github.com/Traliran/CTinyASR)
+
 ## 26.12.2026
 > I wrote a book titled "Architecture Under Control," which covers how to manage AI agents and architecture. 
 > [Read](https://github.com/Traliran/Architecture-Under-Control)
