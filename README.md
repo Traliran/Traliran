@@ -9,14 +9,18 @@ Minimalist software developer focused on building lightweight, privacy-first too
 
 ##  Featured Projects & Ecosystem
 
+## Featured Projects & Ecosystem
+
 | Project | Tech Stack | Description & Key Features |
 | :--- | :--- | :--- |
 | **[Traliran AI Hub](https://github.com/Traliran/traliran-ai-hub)** | Web, Browser-native, Serverless | A lightweight, serverless, and privacy-first AI web client and sandbox running directly in your browser. Features a built-in code execution environment, a full-fledged AI IDE, and a parallel model benchmarking tool. Connects directly to Groq, Gemini, OpenAI, OpenRouter, DeepSeek, Qwen, GLM, Claude, and local backends (Ollama / Llama.cpp) with zero middlemen. |
-| ↳ **[Traliran AI Hub CLI](https://github.com/Traliran/traliran-ai-hub-cli)** | CLI / Terminal | A terminal-native interface for the AI Hub. |
 | **[du-rank](https://github.com/Traliran/du-rank)** | Single-file POSIX C | A tiny, single-file POSIX C disk usage analyzer that visually ranks directories and files by size directly in your terminal. |
 | **[noteSS](https://github.com/Traliran/notess)** | Pure C, GTK 4, libcurl | Ultra-light desktop app for fast text-note capture to [Memos](https://www.usememos.com/) API v1. Pure C, GTK 4, libcurl. No JSON libraries, no bloat — KISS. |
 | **[CWTNote](https://github.com/Traliran/CWTNote/)** | C, GTK 4, libadwaita | Local-first Markdown notes for Linux desktop in C/GTK4 & libadwaita with automatic Git history, wikilinks, live preview, and fast capture. |
 | **[tskrun](https://github.com/Traliran/tskrun/)** | Task Execution Skill | A skill for executing software and configuration tasks strictly per specification with minimal diff, KISS simplicity, zero unrequested architecture rewrites, zero busywork tool calls, and a concise final report under 1000 tokens. |
+| **[Architecture-Under-Control](https://github.com/Traliran/Architecture-Under-Control)** | Book, Markdown, Python, ReportLab | *KISS Management of an AI Development Team* — an 18-chapter handbook on designing software, writing specs, and managing AI coding agents for predictable results. Published in Russian, English, and Ukrainian as assembled Markdown and compact 6-inch PDFs, with a full *Ticket Service* walkthrough, templates, checklists, Appendices A–G, and 3 reading tracks. Licensed under CC BY-NC-SA 4.0. |
+| **[CTinyASR](https://github.com/Traliran/CTinyASR)** | C11, TinyASR, Wayland, X11 | A single-binary C11 dictation utility for Linux that records audio, transcribes locally with an embedded TinyASR engine (plus Silero VAD and TinyLID auto-detection for EN/RU/UK), and injects text directly into the active window on Wayland or X11. Zero Python, Electron, or cloud — supports toggle and `--once` modes, `--file`/`stdin`, `--stdout`, and `--clipboard-only` (Rust is used at build time for TinyASR). GPL-3.0-or-later. |
+
 
 ---
 
@@ -37,12 +41,6 @@ Minimalist software developer focused on building lightweight, privacy-first too
 ## 20.12.2026
 > **memosSL: Native GTK 4 / Libadwaita Client for Memos**
 > Native Linux client for Memos in Go + GTK 4/Libadwaita with SQLite cache and offline sync. [https://github.com/Traliran/memosSL](https://github.com/Traliran/memosSL)
-
-## 16.12.2026
-> traliran-ai-hub-driftwm now archive.
-
-## 5.12.2026
-> Traliran AI Hub [4.1.0](https://github.com/Traliran/traliran-ai-hub/releases/tag/4.1.0)
 
 ---
 
